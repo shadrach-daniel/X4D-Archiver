@@ -1,9 +1,4 @@
-<p align="center">
-  <a href="docs/x4d-archiver-ad.mp4">
-    <img src="docs/video-poster.jpg" width="100%" alt="Watch the X4D Archiver video">
-  </a>
-</p>
-<p align="center"><a href="docs/x4d-archiver-ad.mp4"><b>▶ Watch the video</b></a></p>
+
 
 # X4D Archiver
 
