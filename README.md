@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="docs/x4d-archiver-ad.mp4">
+    <img src="docs/x4d-preview.gif" width="100%" alt="X4D Archiver preview">
+  </a>
+</p>
+<p align="center"><a href="docs/x4d-archiver-ad.mp4"><b>▶ Watch the full video with sound</b></a></p>
 
 
 # X4D Archiver
