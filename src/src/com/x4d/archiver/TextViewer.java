@@ -41,8 +41,19 @@ public final class TextViewer extends Activity {
     private boolean wrap = true;
 
     @Override // android.app.Activity
+    public void onBackPressed() {
+        if (HexScreen.back(this)) {
+            return;
+        }
+        super.onBackPressed();
+    }
+
+    @Override // android.app.Activity
     protected void onCreate(Bundle bundle) {
         super.onCreate(bundle);
+        if (HexScreen.attach(this)) {
+            return;
+        }
         getWindow().setStatusBarColor(-15594721);
         getWindow().setNavigationBarColor(-14740173);
         LinearLayout linearLayout = new LinearLayout(this);

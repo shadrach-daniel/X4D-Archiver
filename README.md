@@ -15,7 +15,7 @@
 <p align="center"><b>Manage, compress, install and share files from one small app.</b><br>
 No more switching between a file manager, an archiver, an XAPK installer and a sharing app.</p>
 
-**Version 24.0.2** · Android 8.0+ (API 26) · arm64-v8a · package `com.x4d.archiver`
+**Version 24.2.0** · Android 8.0+ (API 26) · arm64-v8a · package `com.x4d.archiver`
 
 ## Contents
 - [Features](#features)
@@ -75,6 +75,10 @@ No internet connection or router is needed. The sender can also **Use same Wi-Fi
 3. Open it in X4D Archiver to browse, copy, move and delete its files.
 
 This uses Android's MTP, so it shows only the storage the other phone exposes, such as internal shared storage and an SD card. Very large files cannot be renamed over USB, and neither can folders.
+
+## Binary tools
+- Hex editor with string search, undo and part extraction
+- ARM and ARM64 code shown as assembly or C-like code
 
 ## Install
 1. Download the APK from this repository's Releases page.

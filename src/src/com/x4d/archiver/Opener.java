@@ -26,6 +26,10 @@ final class Opener {
     }
 
     static boolean open(Activity activity, File file) {
+        boolean zOpen = Bin.open(activity, file);
+        if (zOpen) {
+            return zOpen;
+        }
         String strExt = ext(file.getName());
         if (PACKAGES.contains(strExt)) {
             if ("apk".equals(strExt)) {
