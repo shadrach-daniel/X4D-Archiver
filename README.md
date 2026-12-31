@@ -18,8 +18,10 @@ No more switching between a file manager, an archiver, an XAPK installer and a s
 **Version 24.2.0** · Android 8.0+ (API 26) · arm64-v8a · package `com.x4d.archiver`
 
 ## Contents
+- [Built for backups](#built-for-backups)
 - [Features](#features)
 - [Sharing phone to phone](#sharing-phone-to-phone)
+- [Binary tools](#binary-tools)
 - [Why Rust](#why-rust)
 - [Install](#install)
 - [Using it](#using-it)
@@ -28,6 +30,20 @@ No more switching between a file manager, an archiver, an XAPK installer and a s
 - [Tests](#tests)
 - [Performance](#performance)
 - [License and third-party software](#license-and-third-party-software)
+
+## Built for backups
+
+Pack photos, documents, projects and app files into one archive that is easier to store and move.
+
+| Need | What to use |
+|---|---|
+| Smallest archive | **7z** or **tar.xz** at a high level, such as **Ultra** |
+| Fastest backup | **Store**, ideal for videos, photos and music that are already compressed |
+| Privacy | **AES-256** password, with file-name encryption on supported formats |
+| Size limits | Split into 10, 100, 700 or 4000 MB volumes |
+| Peace of mind | **Test** the archive before you delete the originals |
+
+How much space you save depends on your files. Keep your password safe, because you need it to open the backup.
 
 ## Features
 
@@ -77,8 +93,23 @@ No internet connection or router is needed. The sender can also **Use same Wi-Fi
 This uses Android's MTP, so it shows only the storage the other phone exposes, such as internal shared storage and an SD card. Very large files cannot be renamed over USB, and neither can folders.
 
 ## Binary tools
-- Hex editor with string search, undo and part extraction
-- ARM and ARM64 code shown as assembly or C-like code
+
+Look inside firmware, boot images, native libraries and other binary files, and edit them on your phone.
+
+### Hex editor
+- Tap a row to edit its bytes. The file size stays the same.
+- Find text or hex, such as `7F 45 4C 46`, and jump to any offset.
+- List and filter the text strings in a file, and edit them within their length limit.
+- Undo changes before saving. A copy of the original is kept when you save.
+
+### Parts
+- Scan a file for parts inside it, such as ZIP, ELF, PNG, GZIP or SQLite data.
+- Extract the parts to a folder, edit them, then put them back. Each part must keep its size.
+
+### Code view
+- Read ARM and ARM64 code as **Assembly**, or use **Decompile to C** for C-like code.
+- Browse the functions found in a file.
+- Works on files up to 64 MB. The C output is a reconstruction, not the original source.
 
 ## Install
 1. Download the APK from this repository's Releases page.
@@ -117,6 +148,7 @@ The interface is Java. Heavy work runs in native binaries:
 | `libx4dx.so` | On-device copy and move |
 | `libx4dm.so` | Merges split APK packages |
 | `libadb.so` | Local ADB connection |
+| `libx4ddec.so` | Disassembles and decompiles ARM and ARM64 code |
 
 ## Why Rust
 - **Native speed:** the engine compiles to machine code, with no garbage collector pausing it.
